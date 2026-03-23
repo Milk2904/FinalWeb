@@ -1,0 +1,58 @@
+.add-container {
+  max-width: 600px;
+  margin: 100px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-form input,
+.add-form select,
+.add-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.btn-save {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4c82ff;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.btn-save:hover {
+  background: #3b6cf5;
+}
+
+.error {
+  background: #ffdddd;
+  padding: 10px;
+  color: #b40000;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.back-btn {
+  background: #ddd;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.back-btn:hover {
+  background: #ccc;
+}

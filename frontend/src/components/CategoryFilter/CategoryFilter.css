@@ -1,0 +1,11 @@
+.filter-container {
+  margin-bottom: 20px;
+}
+
+.filter-container select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background: white;
+}
