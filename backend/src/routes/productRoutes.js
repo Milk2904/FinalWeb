@@ -9,9 +9,8 @@ import {
 import { protect } from "../middlewares/authMiddleware.js";
 import { authorize } from "../middlewares/roleMiddleware.js";
 const router = express.Router();
-// router.get("/", protect, getMovies);
 router.get("/", getProducts);
-router.get("/:id", protect, getProductById);
+router.get("/:id", getProductById);
 router.post("/", protect, authorize("admin"), createProduct);
 router.put("/:id", protect, authorize("admin"), updateProduct);
 router.delete("/:id", protect, authorize("admin"), deleteProduct);

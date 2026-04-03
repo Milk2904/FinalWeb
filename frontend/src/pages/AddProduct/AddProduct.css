@@ -1,58 +1,151 @@
-.add-container {
-  max-width: 600px;
-  margin: 100px auto;
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+.form-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #0f1117 0%, #1a1040 50%, #0f1117 100%);
 }
 
-.add-form {
+.form-card {
+  max-width: 680px;
+  width: 100%;
+  background: rgba(22, 27, 39, 0.92);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 15px;
 }
 
-.add-form input,
-.add-form select,
-.add-form textarea {
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
-  font-size: 16px;
+.form-header {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--card-border);
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
-.btn-save {
-  padding: 12px;
-  border-radius: 8px;
-  border: none;
-  background: #4c82ff;
+.btn-circle-back {
+  width: 44px;
+  height: 44px;
+  background: rgba(108, 99, 255, 0.1);
+  color: var(--primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  border: 1px solid rgba(108, 99, 255, 0.2);
+}
+
+.btn-circle-back:hover {
+  background: var(--primary);
   color: white;
-  font-size: 17px;
-  cursor: pointer;
+  transform: scale(1.05);
 }
 
-.btn-save:hover {
-  background: #3b6cf5;
+.title-group h1 { font-size: 1.5rem; color: white; margin-bottom: 4px; }
+
+.title-group p { color: var(--text-muted); font-size: 0.85rem; }
+
+.premium-form { padding: 30px; }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
 }
 
-.error {
-  background: #ffdddd;
+.form-section { display: flex; flex-direction: column; gap: 8px; }
+
+.form-section.full { grid-column: 1 / -1; }
+
+.form-section label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.form-section input, .form-section select {
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  color: white;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.form-section input:focus, .form-section select:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: rgba(108, 99, 255, 0.08);
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+.form-image-preview {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
   padding: 10px;
-  color: #b40000;
-  border-radius: 6px;
+  border-radius: 12px;
+}
+
+.form-image-preview img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--card-border);
+}
+
+.form-image-preview span { color: var(--text-dim); font-size: 0.8rem; }
+
+.form-error-msg {
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  color: #ff8888;
+  padding: 12px;
+  margin: 20px 30px -10px;
+  border-radius: 10px;
   text-align: center;
+  font-size: 0.9rem;
 }
 
-.back-btn {
-  background: #ddd;
-  border: none;
-  padding: 8px 14px;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-bottom: 15px;
+.form-actions-footer {
+  margin-top: 40px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
 }
 
-.back-btn:hover {
-  background: #ccc;
+.btn-cancel-flat {
+  background: transparent;
+  color: var(--text-dim);
+  padding: 14px 24px;
+}
+
+.btn-cancel-flat:hover { color: white; }
+
+.btn-save-glow {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 14px 34px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(108, 99, 255, 0.4);
+}
+
+.btn-save-glow:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(108, 99, 255, 0.6); }
+
+@media (max-width: 600px) {
+  .form-grid { grid-template-columns: 1fr; }
 }
